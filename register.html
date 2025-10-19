@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logibook - Inscription</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+    <div class="register-container">
+        <h2>Créer un compte</h2>
+        <input type="text" id="registerName" placeholder="Nom complet">
+        <input type="email" id="registerEmail" placeholder="Email">
+        <input type="password" id="registerPassword" placeholder="Mot de passe">
+        <button id="registerButton">Créer un compte</button>
+        <p><a href="index.html">Se connecter</a></p>
+    </div>
+</div>
+<script src="https://www.gstatic.com/firebasejs/9.17.2/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.17.2/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.17.2/firebase-firestore.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/register.js"></script>
+</body>
+</html>

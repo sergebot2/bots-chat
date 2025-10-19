@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logibook - Mur public</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>Logibook</h1>
+        <input type="text" id="searchUser" placeholder="Rechercher un utilisateur">
+        <button id="logoutButton">Déconnexion</button>
+    </div>
+    <div id="feed"></div>
+    <div class="message-container">
+        <input type="text" id="messageInput" placeholder="Écrire un message...">
+        <button id="sendMessage">Envoyer</button>
+    </div>
+</div>
+<script src="https://www.gstatic.com/firebasejs/9.17.2/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.17.2/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.17.2/firebase-firestore.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/feed.js"></script>
+</body>
+</html>
